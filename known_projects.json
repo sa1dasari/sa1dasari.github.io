@@ -95,5 +95,11 @@
     "state": "completed",
     "title": "System Design Visualizer (Claude Code Skill)",
     "checked_at": "2026-11-23"
+  },
+  "togetherness": {
+    "included": true,
+    "state": "completed",
+    "title": "Togetherness \u2013 Personalized Love Story Website Generator",
+    "checked_at": "2026-12-04"
   }
 }
